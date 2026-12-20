@@ -170,6 +170,10 @@ These settings may be adjusted following retrieval evaluation.
 - Logging and monitoring
 - Production deployment
 
+## Application Screenshot
+
+![Enterprise Document Assistant](enterprise-document-assistant.png)
+
 ## Author
 
 Syed Razviuddin
