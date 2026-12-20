@@ -94,10 +94,9 @@ enterprise-document-assistant/
 
 ### 1. Clone the repository
 
-    git clone https://github.com/YOUR_USERNAME/enterprise-document-assistant.git
+    git clone https://github.com/syed-ai-ml-lab/enterprise-document-assistant.git
 
     cd enterprise-document-assistant
-
 ### 2. Create a virtual environment
 
     python -m venv myvenv
